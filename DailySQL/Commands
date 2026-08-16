@@ -1,0 +1,32 @@
+
+
+Q - 1 ) SQL commands are commonly divided into 5 main types:
+
+| Type| Full Form                    | Purpose                            | Common Commands                       |
+| ----| ---------------------------- | ---------------------------------- | ------------------------------------- |
+| DDL | Data Definition Language     | Creates/changes database structure | `CREATE`, `ALTER`, `DROP`, `TRUNCATE` |
+| DML | Data Manipulation Language   | Adds/changes/deletes data          | `INSERT`, `UPDATE`, `DELETE`          |
+| DQL | Data Query Language          | Retrieves data                     | `SELECT`                              |
+| DCL | Data Control Language        | Controls permissions               | `GRANT`, `REVOKE`                     |
+| TCL | Transaction Control Language | Manages transactions               | `COMMIT`, `ROLLBACK`, `SAVEPOINT`     |
+
+
+
+
+Q - 2 ) Difference between SQL and NOSQL Database ?
+
+| Feature        | SQL Database                 | NoSQL Database                          |
+| -------------- | ---------------------------- | --------------------------------------- |
+| Full form      | Structured Query Language    | Not Only SQL                            |
+| Data structure | **Tables** (rows & columns)  | Documents, key-value, graphs, etc.      |
+| Schema         | **Fixed/structured schema**  | Flexible schema                         |
+| Relationships  | Very good for related data   | Usually less dependent on relationships |
+| Query language | SQL                          | Depends on the database                 |
+| Scaling        | Usually **vertical** scaling | Usually **horizontal** scaling          |
+| Best for       | Structured, relational data  | Large/flexible/changing data            |
+| Examples       | PostgreSQL, MySQL, Oracle    | MongoDB, Cassandra, Redis               |
+
+
+
+
+
